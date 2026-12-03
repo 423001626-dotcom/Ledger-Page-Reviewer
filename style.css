@@ -1,0 +1,767 @@
+/* Palette (5 colors): maroon #6a1b34, gold #b8932f, black #1c1c1c, light gray #e0e0e0, white #ffffff */
+
+/* border-box: padding and border count inside the width, so boxes dont get wider than we set */
+* {
+    box-sizing: border-box;
+}
+/* smooth scrolling when you click the menu links */
+html {
+    scroll-behavior: smooth;
+}
+/* default font, size, line spacing and text color for the whole page */
+body {
+    margin: 0;
+    font-family: "Hanken Grotesk", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #1c1c1c;
+    background: #ffffff;
+}
+/* images never get wider than their box */
+img {
+    max-width: 100%;
+    display: block;
+}
+a {
+    color: #6a1b34;
+}
+p {
+    margin: 0 0 16px;
+    max-width: 680px;
+}
+/* headings use Zilla Slab, everything else uses Hanken Grotesk. only two fonts */
+h1,
+h2,
+h3 {
+    font-family: "Zilla Slab", Georgia, serif;
+    color: #6a1b34;
+    line-height: 1.2;
+    margin: 0 0 10px;
+    font-weight: 600;
+}
+h1 {
+    font-size: 46px;
+    font-weight: 700;
+}
+h2 {
+    font-size: 32px;
+}
+h3 {
+    font-size: 20px;
+}
+/* centers the content and limits the width to 1120px. margin auto does the centering */
+.wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+summary:focus {
+    outline: 3px solid #b8932f;
+    outline-offset: 2px;
+}
+/* skip link is pushed off screen until you tab to it */
+.skip {
+    position: absolute;
+    left: -999px;
+}
+.skip:focus {
+    left: 10px;
+    top: 10px;
+    background: #ffffff;
+    padding: 8px 16px;
+}
+
+/* header */
+/* sticky: header stays at the top while scrolling. gold line at the bottom */
+.site-head {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #ffffff;
+    border-bottom: 4px solid #b8932f;
+}
+/* flexbox: logo on one side, menu on the other */
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 76px;
+}
+.brand img {
+    height: 46px;
+    width: auto;
+}
+/* menu is flexbox too, so the links sit in a row */
+.nav {
+    display: flex;
+    align-items: center;
+}
+.nav a {
+    margin-left: 22px;
+    text-decoration: none;
+    color: #1c1c1c;
+    font-weight: 500;
+    font-size: 16px;
+}
+.nav a:hover {
+    color: #6a1b34;
+    text-decoration: underline;
+}
+.nav a.btn,
+.nav a.btn:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* buttons */
+/* base button. line and gold only change the colors */
+.btn {
+    display: inline-block;
+    font-family: "Hanken Grotesk", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    background: #6a1b34;
+    color: #ffffff;
+    border: 1px solid #6a1b34;
+    padding: 11px 22px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.btn:hover {
+    background: #1c1c1c;
+    border-color: #1c1c1c;
+}
+.btn.line {
+    background: #ffffff;
+    color: #6a1b34;
+}
+.btn.line:hover {
+    background: #e0e0e0;
+    color: #6a1b34;
+}
+.btn.gold {
+    background: #b8932f;
+    border-color: #b8932f;
+    color: #1c1c1c;
+}
+.btn.gold:hover {
+    background: #ffffff;
+    border-color: #b8932f;
+}
+
+/* hero */
+/* maroon band at the top of the page */
+.hero {
+    background: #6a1b34;
+    color: #ffffff;
+    padding: 70px 0;
+}
+/* two columns with flex: text on the left, search box on the right */
+.hero .wrap {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+.hero-text {
+    width: 55%;
+}
+.hero h1 {
+    color: #ffffff;
+}
+.hero .lede {
+    font-size: 19px;
+    color: #ffffff;
+}
+.hero .tag {
+    font-weight: 600;
+    color: #ffffff;
+    margin: 24px 0;
+}
+.actions .btn {
+    margin: 0 12px 10px 0;
+}
+/* white search box with a gold line on top */
+.finder {
+    width: 45%;
+    background: #ffffff;
+    color: #1c1c1c;
+    border-top: 5px solid #b8932f;
+    padding: 26px;
+}
+.finder label {
+    display: block;
+    font-family: "Zilla Slab", Georgia, serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #6a1b34;
+    margin-bottom: 10px;
+}
+.finder input {
+    width: 100%;
+    font: inherit;
+    padding: 11px 12px;
+    border: 1px solid #1c1c1c;
+}
+.finder h2 {
+    font-family: "Hanken Grotesk", Arial, sans-serif;
+    font-size: 16px;
+    color: #1c1c1c;
+    margin: 20px 0 4px;
+}
+.finder ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.finder li a {
+    display: block;
+    padding: 9px 0;
+    border-bottom: 1px solid #e0e0e0;
+    text-decoration: none;
+    color: #1c1c1c;
+}
+.finder li a:hover {
+    color: #6a1b34;
+    font-weight: 600;
+}
+
+/* sections */
+/* every section uses the same padding so the spacing looks even */
+.sec {
+    padding: 70px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+/* light gray background on every other section to separate them */
+.sec.alt {
+    background: #e0e0e0;
+}
+/* two columns again: title on the left, content on the right */
+.sec .wrap {
+    display: flex;
+    gap: 48px;
+}
+.sec-head {
+    width: 30%;
+}
+.sec-head h2 {
+    border-top: 4px solid #b8932f;
+    padding-top: 14px;
+}
+.sec-head p {
+    color: #1c1c1c;
+    font-size: 16px;
+}
+.sec-body {
+    width: 70%;
+}
+/* maroon band for the privacy note */
+.sec.band {
+    background: #6a1b34;
+    border-bottom: 0;
+}
+.sec.band h2 {
+    color: #ffffff;
+}
+.sec.band p {
+    color: #ffffff;
+}
+
+.pillars,
+.team,
+.mv {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.pillars div,
+.team div {
+    width: 48%;
+    border-top: 1px solid #e0e0e0;
+    padding: 16px 0 8px;
+}
+.pillars p,
+.team p {
+    font-size: 16px;
+    color: #1c1c1c;
+}
+.mv {
+    margin-top: 24px;
+}
+.mv div {
+    width: 48%;
+    border-left: 4px solid #6a1b34;
+    padding-left: 18px;
+}
+
+/* one service = one row. name and description on the left, list on the right */
+.svc {
+    display: flex;
+    gap: 32px;
+    border-top: 1px solid #e0e0e0;
+    padding: 24px 0;
+}
+.svc:first-child {
+    border-top: 3px solid #6a1b34;
+}
+.svc > div {
+    width: 50%;
+}
+.svc ul {
+    width: 50%;
+    margin: 0;
+    padding-left: 18px;
+}
+.svc li,
+.pkg li {
+    margin-bottom: 4px;
+}
+.svc p {
+    color: #1c1c1c;
+    margin: 0;
+}
+
+/* the 3 package boxes side by side */
+.pkgs {
+    display: flex;
+    gap: 20px;
+}
+/* flex column, so the button can stay at the bottom of every box */
+.pkg {
+    width: 33.33%;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-top: 5px solid #1c1c1c;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+/* the highlighted maroon box (business package) */
+.pkg.feat {
+    border-color: #6a1b34;
+    border-top-color: #b8932f;
+    background: #6a1b34;
+    color: #ffffff;
+}
+.pkg.feat h3,
+.pkg.feat .price,
+.pkg.feat .for {
+    color: #ffffff;
+}
+.pkg.feat .flag {
+    color: #ffffff;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+.pkg .price {
+    font-family: "Zilla Slab", Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 4px 0;
+}
+.pkg .price small {
+    font-family: "Hanken Grotesk", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+.pkg .for {
+    color: #1c1c1c;
+    font-size: 16px;
+}
+/* flex: 1 makes the list take the extra space, which pushes the button down */
+.pkg ul {
+    margin: 0 0 22px;
+    padding-left: 18px;
+    font-size: 16px;
+    flex: 1;
+}
+.pkg .btn {
+    align-self: flex-start;
+}
+.pkg.feat .btn {
+    background: #b8932f;
+    border-color: #b8932f;
+    color: #1c1c1c;
+}
+.pkg.feat .btn:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+}
+.addons {
+    margin-top: 48px;
+}
+/* add-ons table, black header row */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+th,
+td {
+    text-align: left;
+    padding: 11px 14px;
+    border-bottom: 1px solid #e0e0e0;
+}
+th {
+    background: #1c1c1c;
+    color: #ffffff;
+    font-weight: 600;
+}
+td:last-child,
+th:last-child {
+    text-align: right;
+}
+.note {
+    font-size: 14px;
+    color: #1c1c1c;
+    margin-top: 16px;
+}
+
+/* the numbered steps in how it works */
+.steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.steps li {
+    display: flex;
+    padding: 18px 0;
+    border-top: 1px solid #e0e0e0;
+}
+.steps .n {
+    width: 56px;
+    font-family: "Zilla Slab", Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #6a1b34;
+}
+.steps h3 {
+    font-size: 19px;
+    margin-bottom: 4px;
+}
+.steps p {
+    margin: 0;
+    color: #1c1c1c;
+}
+
+.team .role {
+    color: #6a1b34;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+.team h3 {
+    margin: 0;
+}
+
+/* testimonials, gold line on the left */
+blockquote {
+    margin: 0 0 26px;
+    padding-left: 20px;
+    border-left: 4px solid #b8932f;
+}
+blockquote p {
+    font-family: "Zilla Slab", Georgia, serif;
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+}
+blockquote footer {
+    color: #1c1c1c;
+    font-size: 15px;
+}
+.fine {
+    font-size: 14px;
+    color: #1c1c1c;
+}
+
+/* faq boxes. the summary is the question you click */
+details {
+    border-top: 1px solid #e0e0e0;
+}
+details.last {
+    border-bottom: 1px solid #e0e0e0;
+}
+summary {
+    cursor: pointer;
+    padding: 16px 0;
+    font-weight: 600;
+}
+details p {
+    color: #1c1c1c;
+}
+
+/* form */
+fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0 0 30px;
+}
+legend {
+    font-family: "Zilla Slab", Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #6a1b34;
+    padding: 0 0 8px;
+    border-bottom: 2px solid #b8932f;
+    width: 100%;
+    margin-bottom: 16px;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.f {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+.f.full {
+    width: 100%;
+}
+.f label {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.f input,
+.f select,
+.f textarea {
+    font: inherit;
+    padding: 10px 12px;
+    border: 1px solid #1c1c1c;
+    background: #ffffff;
+    color: #1c1c1c;
+}
+.chk {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* contact details. floats put the label and the answer side by side */
+.contact dl {
+    margin: 0 0 24px;
+    overflow: hidden;
+}
+.contact dt {
+    float: left;
+    clear: left;
+    width: 160px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.contact dd {
+    margin: 0 0 8px 160px;
+}
+
+/* footer */
+/* black footer */
+.site-foot {
+    background: #1c1c1c;
+    color: #ffffff;
+    padding: 56px 0 30px;
+    font-size: 16px;
+}
+.site-foot a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.site-foot a:hover {
+    color: #b8932f;
+    text-decoration: underline;
+}
+/* footer link columns using flex */
+.foot-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #b8932f;
+}
+.foot-top > div {
+    width: 18%;
+}
+.foot-top > div:first-child {
+    width: 28%;
+}
+.site-foot h2 {
+    font-size: 18px;
+    color: #b8932f;
+    margin-bottom: 10px;
+}
+.site-foot ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.site-foot li {
+    margin-bottom: 6px;
+}
+.site-foot .name {
+    font-family: "Zilla Slab", Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 8px;
+}
+.site-foot small {
+    display: block;
+    font-size: 14px;
+    color: #ffffff;
+    max-width: 900px;
+    margin-top: 12px;
+}
+.foot-bot {
+    padding-top: 24px;
+}
+
+/* legal page */
+.legal {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 56px 24px;
+}
+.legal h2 {
+    margin-top: 44px;
+    border-top: 4px solid #b8932f;
+    padding-top: 14px;
+}
+.legal h3 {
+    font-size: 18px;
+    margin: 22px 0 4px;
+}
+
+/* tablet and mobile */
+/* tablet and smaller: the columns stack on top of each other */
+@media (max-width: 900px) {
+    h1 {
+        font-size: 36px;
+    }
+    h2 {
+        font-size: 28px;
+    }
+    .site-head .wrap {
+        position: relative;
+    }
+    .nav {
+        display: none;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        background: #ffffff;
+        border-bottom: 4px solid #b8932f;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 24px 20px;
+    }
+    .nav.open {
+        display: flex;
+    }
+    .nav a {
+        margin: 8px 0;
+    }
+    .hero .wrap,
+    .sec .wrap,
+    .pkgs {
+        display: block;
+    }
+    .hero-text,
+    .finder,
+    .sec-head,
+    .sec-body,
+    .pkg {
+        width: 100%;
+    }
+    .finder {
+        margin-top: 36px;
+    }
+    .sec-head {
+        margin-bottom: 28px;
+    }
+    .pkg {
+        margin-bottom: 20px;
+    }
+    .foot-top {
+        flex-wrap: wrap;
+    }
+    .foot-top > div,
+    .foot-top > div:first-child {
+        width: 45%;
+    }
+}
+/* phone: everything becomes one column */
+@media (max-width: 620px) {
+    .pillars div,
+    .team div,
+    .mv div,
+    .f {
+        width: 100%;
+    }
+    .mv div {
+        margin-bottom: 18px;
+    }
+    .svc {
+        display: block;
+    }
+    .svc > div,
+    .svc ul {
+        width: 100%;
+    }
+    .svc ul {
+        margin-top: 12px;
+    }
+    .contact dt {
+        float: none;
+        width: auto;
+        margin: 0;
+    }
+    .contact dd {
+        margin: 0 0 12px 0;
+    }
+    .foot-top > div,
+    .foot-top > div:first-child {
+        width: 100%;
+    }
+    .sec {
+        padding: 48px 0;
+    }
+    .hero {
+        padding: 40px 0;
+    }
+}
+
+/* extra rules we added last */
+.hero .brand-line {
+    color: #ffffff;
+    font-weight: 600;
+    border-left: 4px solid #b8932f;
+    padding-left: 12px;
+    margin-bottom: 18px;
+}
+.site-foot img {
+    height: 58px;
+    width: auto;
+    margin-bottom: 12px;
+}
+.credits {
+    margin-bottom: 20px;
+}
+.credits p {
+    margin: 0 0 4px;
+}
+.credits strong {
+    color: #ffffff;
+}
+tfoot td {
+    text-align: left;
+    font-size: 15px;
+    background: #e0e0e0;
+}

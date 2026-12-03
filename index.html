@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<!-- language is English, this helps screen readers -->
+<html lang="en">
+    <!-- head: info for the browser, only the title shows up (on the tab) -->
+    <head>
+        <!-- so special characters like the peso sign show correctly -->
+        <meta charset="utf-8" />
+        <!-- makes the page fit phone screens instead of zooming out -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <!-- text on the browser tab -->
+        <title>
+            Ledger &amp; Lign | Accounting, Bookkeeping, Tax and Advisory
+        </title>
+        <meta
+            name="description"
+            content="Ledger &amp; Lign: accounting, bookkeeping, tax and advisory support for small businesses in the Philippines."
+        />
+        <!-- Google Fonts: Zilla Slab for headings, Hanken Grotesk for the rest -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <!-- small logo on the browser tab -->
+        <link rel="icon" type="image/x-icon" href="assets/logo_icon__1_-removebg-preview.png"/>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Zilla+Slab:wght@500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <!-- our own css file, all the design is in there -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- hidden link for keyboard users, it only shows when you press Tab -->
+        <a class="skip" href="#main">Skip to content</a>
+        <!-- top bar: logo on the left, menu on the right -->
+        <header class="site-head">
+            <div class="wrap bar">
+                <!-- logo, clicking it goes back to the homepage -->
+                <a class="brand" href="index.html"
+                    ><img
+                        src="assets/logo.png"
+                        width="190"
+                        height="46"
+                        alt="Ledger &amp; Lign logo: Fixing your numbers into alignment"
+                /></a>
+                <!-- menu links, they jump to the sections using the ids (#about, #services, etc.) -->
+                <nav class="nav" aria-label="Main">
+                    <a href="index.html#about">About</a
+                    ><a href="index.html#services">Services</a
+                    ><a href="index.html#packages">Packages</a
+                    ><a href="index.html#how-it-works">How it works</a
+                    ><a href="index.html#team">Team</a
+                    ><a href="index.html#faqs">FAQs</a
+                    ><a href="index.html#contact">Contact</a>
+                    <a class="btn" href="index.html#consultation"
+                        >Request a consultation</a
+                    >
+                </nav>
+            </div>
+        </header>
+        <!-- all the page content goes here, between the header and the footer -->
+        <main id="main">
+            <!-- hero: tagline, h1, the two buttons and the service search -->
+            <section class="hero">
+                <div class="wrap">
+                    <div class="hero-text">
+                        <p class="brand-line">
+                            Ledger &amp; Lign: Fixing Your Numbers Into
+                            Alignment.
+                        </p>
+                        <h1>
+                            Your business finances, organized and under control.
+                        </h1>
+                        <p class="lede">
+                            From everyday bookkeeping to tax compliance and
+                            financial reporting, Ledger &amp; Lign helps keep
+                            your business finances accurate, organized, and
+                            aligned.
+                        </p>
+                        <p class="tag">
+                            Know your numbers. Focus on growing your business.
+                        </p>
+                        <div class="actions">
+                            <a class="btn line" href="#consultation"
+                                >Request a Consultation</a
+                            ><a class="btn gold" href="#services"
+                                >Explore Our Services</a
+                            >
+                        </div>
+                    </div>
+                    <!-- search box and popular services, on the right side of the hero -->
+                    <div class="finder">
+                        <label for="svc-search"
+                            >What accounting service do you need?</label
+                        >
+                        <input
+                            id="svc-search"
+                            type="search"
+                            list="service-names"
+                            placeholder="Search for a service"
+                            autocomplete="off"
+                        />
+                        <!-- the suggestions that drop down while typing in the search box -->
+                        <datalist id="service-names">
+                            <option value="Bookkeeping Services"></option>
+                            <option
+                                value="Tax Preparation &amp; Filing"
+                            ></option>
+                            <option
+                                value="Financial Statement Preparation"
+                            ></option>
+                            <option value="Payroll Management"></option>
+                            <option
+                                value="Business Registration Assistance"
+                            ></option>
+                            <option value="Accounting Consultation"></option>
+                            <option value="Financial Records Cleanup"></option>
+                            <option value="Catch-up Bookkeeping"></option>
+                        </datalist>
+                        <h2>Popular services</h2>
+                        <!-- each link goes to its service section further down -->
+                        <ul id="popular">
+                            <li>
+                                <a href="#svc-bookkeeping"
+                                    >Bookkeeping Services</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#svc-tax"
+                                    >Tax Preparation &amp; Filing</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#svc-reporting"
+                                    >Financial Statement Preparation</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#svc-payroll">Payroll Management</a>
+                            </li>
+                            <li>
+                                <a href="#svc-registration"
+                                    >Business Registration Assistance</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#svc-advisory"
+                                    >Accounting Consultation</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#addons">Financial Records Cleanup</a>
+                            </li>
+                            <li><a href="#addons">Catch-up Bookkeeping</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- about us -->
+            <section class="sec" id="about">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>Bringing your business finances into alignment</h2>
+                    </div>
+                    <div class="sec-body">
+                        <p>
+                            At Ledger &amp; Lign, we understand that handling
+                            financial responsibilities can become overwhelming,
+                            especially for small business owners and
+                            entrepreneurs who already have many aspects of their
+                            business to manage. Whether you are starting a small
+                            business, managing an established company, or
+                            working as a freelancer, our goal is to make your
+                            financial responsibilities easier to understand and
+                            manage.
+                        </p>
+                        <p>
+                            We believe that good financial management starts
+                            with accurate records, clear communication, and a
+                            reliable accounting partner.
+                        </p>
+                        <!-- mission and vision side by side -->
+                        <div class="mv">
+                            <div>
+                                <h3>Our mission</h3>
+                                <p>
+                                    To provide affordable, accurate, and
+                                    confidential financial services that help
+                                    businesses stay compliant and make better
+                                    decisions.
+                                </p>
+                            </div>
+                            <div>
+                                <h3>Our vision</h3>
+                                <p>
+                                    Ledger &amp; Lign is a local accounting and
+                                    bookkeeping firm dedicated to helping small
+                                    business owners manage their finances with
+                                    ease and confidence. Your time is best spent
+                                    running your business, not stressing over
+                                    spreadsheets.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- why choose us, 5 short points -->
+            <section class="sec alt" id="why">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>Why choose Ledger &amp; Lign?</h2>
+                    </div>
+                    <div class="sec-body pillars">
+                        <div>
+                            <h3>Accurate financial records</h3>
+                            <p>
+                                Dependable, accurate, and accessible accounting
+                                and bookkeeping for individuals and businesses,
+                                so recordkeeping is simple and better-informed
+                                decisions follow.
+                            </p>
+                        </div>
+                        <div>
+                            <h3>Reliable accounting support</h3>
+                            <p>
+                                Our team assists with bookkeeping, payroll, tax
+                                preparation, and financial reporting.
+                            </p>
+                        </div>
+                        <div>
+                            <h3>Transparent service packages</h3>
+                            <p>
+                                Clear pricing and practical solutions based on
+                                business needs.
+                            </p>
+                        </div>
+                        <div>
+                            <h3>Client-focused solutions</h3>
+                            <p>
+                                Every business has different financial
+                                requirements. Our services are designed to
+                                accommodate them.
+                            </p>
+                        </div>
+                        <div>
+                            <h3>Confidentiality and responsibility</h3>
+                            <p>
+                                We value the privacy of client information and
+                                handle financial records responsibly.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- the 6 services. each one has an id so the popular links can jump to it -->
+            <section class="sec" id="services">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>Accounting solutions that keep you on track</h2>
+                        <p>
+                            Six core services. Choose one, or combine them in a
+                            package.
+                        </p>
+                    </div>
+                    <div class="sec-body">
+                        <div class="svc" id="svc-bookkeeping">
+                            <div>
+                                <h3>Bookkeeping Services</h3>
+                                <p>
+                                    Recording, organizing, and maintaining
+                                    accurate financial transactions.
+                                </p>
+                            </div>
+                            <ul>
+                                <li>Recording daily sales and expenses</li>
+                                <li>Monitoring purchases and payments</li>
+                                <li>Organizing financial documents</li>
+                                <li>Maintaining transaction records</li>
+                                <li>Monthly bookkeeping summaries</li>
+                            </ul>
+                        </div>
+                        <div class="svc" id="svc-tax">
+                            <div>
+                                <h3>Tax Compliance &amp; Filing</h3>
+                                <p>
+                                    Preparation and filing assistance for tax
+                                    returns and compliance with BIR
+                                    requirements.
+                                </p>
+                            </div>
+                            <ul>
+                                <li>Tax return preparation</li>
+                                <li>Tax filing assistance</li>
+                                <li>Monitoring tax deadlines</li>
+                                <li>Organizing tax-related documents</li>
+                                <li>BIR compliance assistance</li>
+                            </ul>
+                        </div>
+                        <div class="svc" id="svc-reporting">
+                            <div>
+                                <h3>Financial Reporting</h3>
+                                <p>
+                                    Preparation of financial statements and
+                                    reports for business monitoring and
+                                    decision-making.
+                                </p>
+                            </div>
+                            <ul>
+                                <li>Income statements</li>
+                                <li>Balance sheets</li>
+                                <li>Cash flow summaries</li>
+                                <li>Monthly financial reports</li>
+                                <li>Financial performance monitoring</li>
+                            </ul>
+                        </div>
+                        <div class="svc" id="svc-payroll">
+                            <div>
+                                <h3>Payroll Management</h3>
+                                <p>
+                                    Payroll computation and maintenance of
+                                    employee compensation records.
+                                </p>
+                            </div>
+                            <ul>
+                                <li>Salary computation</li>
+                                <li>Payslip preparation</li>
+                                <li>Payroll deductions</li>
+                                <li>Employee compensation records</li>
+                                <li>Payroll summaries</li>
+                            </ul>
+                        </div>
+                        <div class="svc" id="svc-registration">
+                            <div>
+                                <h3>
+                                    Business Registration &amp; Compliance
+                                    Assistance
+                                </h3>
+                                <p>
+                                    Assistance with business registration,
+                                    permits, and regulatory documentation.
+                                </p>
+                            </div>
+                            <ul>
+                                <li>Business registration guidance</li>
+                                <li>Preparation of required documents</li>
+                                <li>Registration process assistance</li>
+                                <li>Compliance documentation</li>
+                                <li>Renewal reminders</li>
+                            </ul>
+                        </div>
+                        <div class="svc" id="svc-advisory">
+                            <div>
+                                <h3>Financial Consultation &amp; Advisory</h3>
+                                <p>
+                                    Financial analysis, budgeting, business
+                                    planning, and accounting consultation.
+                                </p>
+                            </div>
+                            <ul>
+                                <li>Financial performance analysis</li>
+                                <li>Budget preparation</li>
+                                <li>Cash flow monitoring</li>
+                                <li>Business financial planning</li>
+                                <li>Accounting consultations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- prices: 3 packages and a table of add-ons -->
+            <section class="sec alt" id="packages">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>
+                            Find the right accounting support for your business
+                        </h2>
+                        <p>Monthly packages with clear starting prices.</p>
+                    </div>
+                    <div class="sec-body">
+                        <!-- the 3 package boxes. the business one has the feat class so it looks highlighted -->
+                        <div class="pkgs">
+                            <div class="pkg">
+                                <h3>Starter Package</h3>
+                                <p class="price">
+                                    &#8369;2,500 <small>/ month</small>
+                                </p>
+                                <p class="for">
+                                    For freelancers, startups, and small
+                                    businesses.
+                                </p>
+                                <ul>
+                                    <li>
+                                        Basic bookkeeping and transaction
+                                        recording
+                                    </li>
+                                    <li>Monthly income and expense summary</li>
+                                    <li>Basic financial monitoring</li>
+                                    <li>Tax compliance reminders</li>
+                                    <li>Email support</li>
+                                </ul>
+                                <a class="btn line" href="#consultation"
+                                    >Choose Starter</a
+                                >
+                            </div>
+                            <div class="pkg feat">
+                                <p class="flag">Most popular</p>
+                                <h3>Business Package</h3>
+                                <p class="price">
+                                    &#8369;5,500 <small>/ month</small>
+                                </p>
+                                <p class="for">
+                                    For growing businesses with regular
+                                    transactions.
+                                </p>
+                                <ul>
+                                    <li>Complete monthly bookkeeping</li>
+                                    <li>Monthly financial statements</li>
+                                    <li>
+                                        Tax preparation and filing assistance
+                                    </li>
+                                    <li>
+                                        Accounts payable and receivable
+                                        monitoring
+                                    </li>
+                                    <li>
+                                        Payroll computation for up to 5
+                                        employees
+                                    </li>
+                                    <li>Priority support</li>
+                                </ul>
+                                <a class="btn" href="#consultation"
+                                    >Choose Business</a
+                                >
+                            </div>
+                            <div class="pkg">
+                                <h3>Premium Package</h3>
+                                <p class="price">
+                                    &#8369;9,500 <small>/ month</small>
+                                </p>
+                                <p class="for">
+                                    For established businesses with more complex
+                                    needs.
+                                </p>
+                                <ul>
+                                    <li>
+                                        Full bookkeeping and accounting support
+                                    </li>
+                                    <li>
+                                        Monthly, quarterly, and annual financial
+                                        reporting
+                                    </li>
+                                    <li>
+                                        Tax preparation and filing assistance
+                                    </li>
+                                    <li>
+                                        Payroll management for up to 15
+                                        employees
+                                    </li>
+                                    <li>
+                                        Financial analysis and business insights
+                                    </li>
+                                    <li>Budgeting and cash flow monitoring</li>
+                                    <li>Dedicated accounting support</li>
+                                </ul>
+                                <a class="btn line" href="#consultation"
+                                    >Choose Premium</a
+                                >
+                            </div>
+                        </div>
+                        <!-- add-ons table -->
+                        <div class="addons" id="addons">
+                            <h3>Single services and add-ons</h3>
+                            <!-- table with a header row (thead). the tfoot row uses colspan to stretch across both columns -->
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Additional service</th>
+                                        <th scope="col">Starting price</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            Business registration assistance
+                                        </td>
+                                        <td>&#8369;3,500</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            Annual financial statement
+                                            preparation
+                                        </td>
+                                        <td>&#8369;3,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Catch-up bookkeeping</td>
+                                        <td>&#8369;2,500</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            Payroll processing (up to 5
+                                            employees)
+                                        </td>
+                                        <td>&#8369;1,500 / month</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            One-hour accounting consultation
+                                        </td>
+                                        <td>&#8369;1,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Financial records cleanup</td>
+                                        <td>&#8369;2,500</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="2">
+                                            Final pricing is confirmed before
+                                            engagement.
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                            <p class="note">
+                                Prices are illustrative starting prices for the
+                                project and may vary depending on transaction
+                                volume, business complexity, and client
+                                requirements. Service inclusions and applicable
+                                filing fees should be confirmed before
+                                engagement.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- how it works -->
+            <section class="sec" id="how-it-works">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>Accounting support made simple</h2>
+                    </div>
+                    <!-- ordered list (ol) because the steps have an order -->
+                    <ol class="sec-body steps">
+                        <li>
+                            <span class="n">1</span>
+                            <div>
+                                <h3>Request a consultation</h3>
+                                <p>
+                                    Tell us about your business and the
+                                    accounting services you need through our
+                                    consultation request form.
+                                </p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="n">2</span>
+                            <div>
+                                <h3>Discuss your requirements</h3>
+                                <p>
+                                    Our team reviews your inquiry and discusses
+                                    the appropriate services and package for
+                                    your business.
+                                </p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="n">3</span>
+                            <div>
+                                <h3>Submit your documents</h3>
+                                <p>
+                                    Provide the necessary financial records and
+                                    supporting documents for the requested
+                                    service.
+                                </p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="n">4</span>
+                            <div>
+                                <h3>Accounting review and processing</h3>
+                                <p>
+                                    Our team organizes, reviews, and processes
+                                    the submitted financial information
+                                    according to the agreed scope of work.
+                                </p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="n">5</span>
+                            <div>
+                                <h3>Receive your reports</h3>
+                                <p>
+                                    Receive your completed financial reports,
+                                    bookkeeping summaries, or other agreed
+                                    deliverables.
+                                </p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- the group members and their roles -->
+            <section class="sec alt" id="team">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>The people behind your financial clarity</h2>
+                        <p>
+                            Organized, responsible, and client-focused
+                            accounting support.
+                        </p>
+                    </div>
+                    <div class="sec-body team">
+                        <div>
+                            <h3>Raine Juan</h3>
+                            <p class="role">
+                                Managing Partner &amp; Operations Manager
+                            </p>
+                            <p>
+                                Oversees daily operations, coordinates team
+                                activities, manages client relationships, and
+                                ensures services are delivered according to
+                                agreed requirements.
+                            </p>
+                        </div>
+                        <div>
+                            <p class="role">
+                                Accounting &amp; Financial Reporting Specialist
+                            </p>
+                            <p>
+                                Prepares and organizes financial statements,
+                                income and expense reports, and other accounting
+                                documents so clients can monitor performance.
+                            </p>
+                        </div>
+                        <div>
+                            <h3>Cris Andrea Joy Bustenera</h3>
+                            <p class="role">Tax Compliance Coordinator</p>
+                            <p>
+                                Assists with tax documentation and records,
+                                monitors filing deadlines, and coordinates BIR
+                                compliance requirements.
+                            </p>
+                        </div>
+                        <div>
+                            <p class="role">Bookkeeping Specialist</p>
+                            <p>
+                                Records business transactions, monitors sales
+                                and expenses, and prepares monthly bookkeeping
+                                summaries.
+                            </p>
+                        </div>
+                        <div>
+                            <h3>Shara Gaye Ligsay</h3>
+                            <p class="role">
+                                Payroll &amp; Administrative Coordinator
+                            </p>
+                            <p>
+                                Assists with payroll computations, employee
+                                compensation records, payslip preparation, and
+                                administrative documentation.
+                            </p>
+                        </div>
+                        <div>
+                            <p class="role">
+                                Business Advisory &amp; Client Relations
+                                Coordinator
+                            </p>
+                            <p>
+                                Coordinates client inquiries, assists with
+                                business registration documents, and supports
+                                consultations, budgeting, and service planning.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- sample client feedback, not real clients -->
+            <section class="sec" id="testimonials">
+                <div class="wrap">
+                    <div class="sec-head"><h2>What our clients say</h2></div>
+                    <div class="sec-body">
+                        <blockquote>
+                            <p>
+                                &ldquo;Ledger &amp; Lign helped us organize our
+                                financial records and made our monthly reporting
+                                much easier.&rdquo;
+                            </p>
+                            <footer>Maria Santos, Small Business Owner</footer>
+                        </blockquote>
+                        <blockquote>
+                            <p>
+                                &ldquo;Their bookkeeping support allowed me to
+                                focus more on running my business instead of
+                                worrying about financial paperwork.&rdquo;
+                            </p>
+                            <footer>Daniel Reyes, Retail Business Owner</footer>
+                        </blockquote>
+                        <blockquote>
+                            <p>
+                                &ldquo;The team explained our financial reports
+                                clearly and helped us understand where our
+                                business stands.&rdquo;
+                            </p>
+                            <footer>Angela Cruz, Entrepreneur</footer>
+                        </blockquote>
+                        <p class="fine">Testimonials are illustrative.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- faqs -->
+            <section class="sec alt" id="faqs">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>Frequently asked questions</h2>
+                    </div>
+                    <div class="sec-body">
+                        <!-- details and summary make the question open and close, no javascript needed -->
+                        <details>
+                            <summary>
+                                What types of businesses do you serve?
+                            </summary>
+                            <p>
+                                We aim to assist freelancers, startups, sole
+                                proprietors, partnerships, and established
+                                businesses.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>
+                                Can I avail of only one accounting service?
+                            </summary>
+                            <p>
+                                Yes. Clients may request individual services
+                                depending on their business requirements and our
+                                agreed scope of work.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>
+                                What documents do I need to prepare?
+                            </summary>
+                            <p>
+                                Requirements depend on the service requested.
+                                These may include sales records, expense
+                                receipts, invoices, bank statements, payroll
+                                information, and previous financial reports.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>
+                                Can I request bookkeeping for previous months?
+                            </summary>
+                            <p>
+                                Yes. Catch-up bookkeeping is available as an
+                                additional service, subject to review of the
+                                volume and condition of your financial records.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>
+                                How do I choose a service package?
+                            </summary>
+                            <p>
+                                You may submit a consultation request so our
+                                team can assess your business requirements and
+                                recommend an appropriate package.
+                            </p>
+                        </details>
+                        <details class="last">
+                            <summary>
+                                Are the service package prices fixed?
+                            </summary>
+                            <p>
+                                The displayed prices are starting prices. Final
+                                pricing may vary depending on transaction
+                                volume, number of employees, and the complexity
+                                of the requested services.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- consultation request form -->
+            <section class="sec" id="consultation">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>Let&rsquo;s get your finances in order</h2>
+                        <p>
+                            Complete the form and our team will review your
+                            inquiry.
+                        </p>
+                    </div>
+                    <div class="sec-body">
+                        <!-- the action is a mailto link, so submitting opens the visitor's email app with the message ready -->
+                        <form
+                            action="mailto:info@ledgerandlign.com?subject=Consultation%20request"
+                            method="post"
+                            enctype="text/plain"
+                        >
+                            <!-- part 1: personal information -->
+                            <fieldset>
+                                <legend>Personal information</legend>
+                                <div class="row">
+                                    <div class="f full">
+                                        <label for="name">Full name</label
+                                        ><input
+                                            id="name"
+                                            name="name"
+                                            required
+                                            autocomplete="name"
+                                        />
+                                    </div>
+                                    <div class="f">
+                                        <label for="email">Email address</label
+                                        ><input
+                                            id="email"
+                                            name="email"
+                                            type="email"
+                                            required
+                                            autocomplete="email"
+                                        />
+                                    </div>
+                                    <div class="f">
+                                        <label for="phone">Contact number</label
+                                        ><input
+                                            id="phone"
+                                            name="phone"
+                                            type="tel"
+                                            required
+                                            autocomplete="tel"
+                                        />
+                                    </div>
+                                </div>
+                            </fieldset>
+                            <!-- part 2: business information -->
+                            <fieldset>
+                                <legend>Business information</legend>
+                                <div class="row">
+                                    <div class="f full">
+                                        <label for="business"
+                                            >Business name</label
+                                        ><input id="business" name="business" />
+                                    </div>
+                                    <div class="f">
+                                        <label for="type">Business type</label
+                                        ><select id="type" name="type" required>
+                                            <option value="">Select one</option>
+                                            <option>Sole Proprietorship</option>
+                                            <option>Partnership</option>
+                                            <option>Corporation</option>
+                                            <option>
+                                                Freelancer / Self-Employed
+                                            </option>
+                                            <option>Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="f">
+                                        <label for="status"
+                                            >Business status</label
+                                        ><select
+                                            id="status"
+                                            name="status"
+                                            required
+                                        >
+                                            <option value="">Select one</option>
+                                            <option>Newly Established</option>
+                                            <option>Currently Operating</option>
+                                            <option>
+                                                Planning to Start a Business
+                                            </option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </fieldset>
+                            <!-- part 3: service inquiry -->
+                            <fieldset>
+                                <legend>Service inquiry</legend>
+                                <div class="row">
+                                    <div class="f">
+                                        <label for="service"
+                                            >Service needed</label
+                                        ><select
+                                            id="service"
+                                            name="service"
+                                            required
+                                        >
+                                            <option value="">Select one</option>
+                                            <option>
+                                                Bookkeeping Services
+                                            </option>
+                                            <option>
+                                                Tax Preparation &amp; Filing
+                                            </option>
+                                            <option>Financial Reporting</option>
+                                            <option>Payroll Management</option>
+                                            <option>
+                                                Business Registration Assistance
+                                            </option>
+                                            <option>
+                                                Financial Consultation
+                                            </option>
+                                            <option>Multiple Services</option>
+                                            <option>Not Sure Yet</option>
+                                        </select>
+                                    </div>
+                                    <div class="f">
+                                        <label for="package"
+                                            >Preferred service package</label
+                                        ><select id="package" name="package">
+                                            <option value="">Select one</option>
+                                            <option>Starter Package</option>
+                                            <option>Business Package</option>
+                                            <option>Premium Package</option>
+                                            <option>Customized Service</option>
+                                            <option>Not Sure Yet</option>
+                                        </select>
+                                    </div>
+                                    <div class="f full">
+                                        <label for="date"
+                                            >Preferred consultation date</label
+                                        ><input
+                                            id="date"
+                                            name="date"
+                                            type="date"
+                                        />
+                                    </div>
+                                    <div class="f full">
+                                        <label for="message"
+                                            >Additional details</label
+                                        ><textarea
+                                            id="message"
+                                            name="message"
+                                            rows="5"
+                                            placeholder="Describe your business requirements or concerns"
+                                        ></textarea>
+                                    </div>
+                                </div>
+                            </fieldset>
+                            <label class="chk"
+                                ><input type="checkbox" required />
+                                <span
+                                    >I have read and agree to the
+                                    <a href="legal.html#privacy"
+                                        >Privacy Policy</a
+                                    >
+                                    and understand how my information will be
+                                    handled.</span
+                                ></label
+                            >
+                            <button class="btn" type="submit">
+                                Submit consultation request
+                            </button>
+                            <p class="note">
+                                Submitting this form is an inquiry only and does
+                                not automatically establish a client-service
+                                agreement.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- short privacy note with a link to the privacy policy -->
+            <section class="sec band" id="privacy-note">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>Your financial information matters</h2>
+                    </div>
+                    <div class="sec-body">
+                        <p>
+                            Financial records contain sensitive business and
+                            personal information. We are committed to handling
+                            client information responsibly, maintaining
+                            confidentiality, and limiting access to authorized
+                            personnel. Your trust is important to us.
+                        </p>
+                        <a class="btn gold" href="legal.html#privacy"
+                            >Read our Privacy Policy</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- contact details -->
+            <section class="sec" id="contact">
+                <div class="wrap">
+                    <div class="sec-head">
+                        <h2>We&rsquo;re ready to help your business</h2>
+                        <p>
+                            Have questions about our services or packages? Get
+                            in touch with our team.
+                        </p>
+                    </div>
+                    <div class="sec-body contact">
+                        <!-- dl is a list of label and answer pairs (Email, Telephone, etc.) -->
+                        <dl>
+                            <dt>Email</dt>
+                            <dd>
+                                <a href="mailto:info@ledgerandlign.com"
+                                    >info@ledgerandlign.com</a
+                                >
+                            </dd>
+                            <dt>Telephone</dt>
+                            <dd>+63 2 8123 4567</dd>
+                            <dt>Business hours</dt>
+                            <dd>Monday&ndash;Friday, 8:00 AM&ndash;5:00 PM</dd>
+                            <dt>Office address</dt>
+                            <dd>
+                                163 E. Mendiola St., San Miguel, Manila, 1005
+                                Metro Manila
+                            </dd>
+                        </dl>
+                        <a class="btn" href="#consultation"
+                            >Request a Consultation</a
+                        >
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- footer: logo, link columns, group details and the disclaimers -->
+        <footer class="site-foot">
+            <div class="wrap">
+                <!-- link columns in the footer -->
+                <div class="foot-top">
+                    <div>
+                        <img
+                            src="assets/logo-footer.png"
+                            width="240"
+                            height="58"
+                            alt="Ledger &amp; Lign logo in white and gold"
+                        />
+                        <p>Fixing Your Numbers Into Alignment.</p>
+                        <p>Accounting, bookkeeping, tax and advisory.</p>
+                    </div>
+                    <div>
+                        <h2>Company</h2>
+                        <ul>
+                            <li><a href="index.html#about">About Us</a></li>
+                            <li><a href="index.html#team">Our Team</a></li>
+                            <li><a href="index.html#services">Services</a></li>
+                            <li>
+                                <a href="index.html#packages"
+                                    >Service Packages</a
+                                >
+                            </li>
+                            <li>
+                                <a href="index.html#testimonials"
+                                    >Client Testimonials</a
+                                >
+                            </li>
+                            <li><a href="index.html#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Resources</h2>
+                        <ul>
+                            <li>
+                                <a href="index.html#faqs"
+                                    >Frequently Asked Questions</a
+                                >
+                            </li>
+                            <li>
+                                <a href="index.html#how-it-works"
+                                    >How It Works</a
+                                >
+                            </li>
+                            <li>
+                                <a href="index.html#faqs">Document Checklist</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Legal &amp; Policies</h2>
+                        <ul>
+                            <li>
+                                <a href="legal.html#terms"
+                                    >Terms &amp; Conditions</a
+                                >
+                            </li>
+                            <li>
+                                <a href="legal.html#privacy">Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href="legal.html#accessibility"
+                                    >Accessibility Statement</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Connect with us</h2>
+                        <ul>
+                            <li>
+                                <a
+                                    href="https://www.facebook.com/NTCManila"
+                                    target="_blank"
+                                    rel="noopener"
+                                    >Facebook</a
+                                >
+                            </li>
+                            <li>
+                                <a href="mailto:info@ledgerandlign.com"
+                                    >Email</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- bottom of the footer -->
+                <div class="foot-bot">
+                    <!-- group 7, names, course code and the year (required by the guidelines) -->
+                    <div class="credits">
+                        <p><strong>Ledger &amp; Lign</strong></p>
+                        <p>Group 7</p>
+                        <p>
+                            Bustenera, Cris Andrea Joy<br />Juan, Raine<br />Ligsay,
+                            Shara Gaye
+                        </p>
+                        <p>Course code: NTC_OAP6</p>
+                        <p>Images: logo is original work of Group 7.</p>
+                    </div>
+                    <p>&copy; 2026 Ledger &amp; Lign. All Rights Reserved.</p>
+                    <small
+                        >Ledger &amp; Lign is a fictional accounting and
+                        bookkeeping services firm created for an academic
+                        website design project. Service descriptions, prices,
+                        personnel, and testimonials are illustrative.</small
+                    >
+                    <small
+                        >The website is not affiliated with any government
+                        agency or regulatory authority. The firm does not issue
+                        government documents or guarantee approval of
+                        registrations, tax filings, or applications. Services
+                        are subject to applicable laws, professional
+                        requirements, and agreed engagement terms.</small
+                    >
+                    <small
+                        >Terms, service inclusions, pricing, and availability
+                        are subject to change.</small
+                    >
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
